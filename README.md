@@ -2,6 +2,11 @@
 
 Biblioteca Python para utilitários relacionados a AWS do time wehandle.
 
+## Documentação
+
+Visão geral, arquitetura, contextos, fluxos, glossário, armadilhas e decisões em
+[docs/index.md](docs/index.md).
+
 ## Requisitos
 
 - Python >= 3.11
@@ -26,10 +31,10 @@ uv pip install .
 A biblioteca é distribuída em um registry PyPI. 
 
 ```bash
-uv add "wehandle-aws-utils@v0.1.1"
+uv add "wehandle-aws-utils>=0.1.3"
 ```
 
-> Substitua `v0.1.1` pela tag desejada quando novas versões forem criadas.
+> Troque `0.1.3` pela versão desejada. A versão atual está em `pyproject.toml`.
 
 ## Desenvolvimento
 
